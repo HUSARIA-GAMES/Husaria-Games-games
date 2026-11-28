@@ -16,3 +16,5 @@ Husaria Games LCD games
 -Сокровище дракона, Sokrovishche drakona, Skarb smoka, Dragon Treasure
 
 -Кинг-Конг, King-Kong, King Kong, King Kong
+
+-Годзилла, Godzilla, Godzilla, Godzilla
